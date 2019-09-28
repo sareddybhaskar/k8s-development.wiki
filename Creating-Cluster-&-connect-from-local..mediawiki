@@ -25,5 +25,5 @@
       2. Add the token to your System.
           doctl auth init --access-tokenee52ce1bdb51a572c35b1c
       3. kubectl get nodes
-       
+        ### ## # ## ### 
 
